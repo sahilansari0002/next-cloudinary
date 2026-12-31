@@ -1,3 +1,18 @@
+<a name="overview"></a>
+<img src=".github/project-guide.svg" width="100%" alt="Next Cloudinary · Image library · Next.js · Cloudinary · React">
+
+<p align="center"><a href="https://github.com/cloudinary-community/next-cloudinary"><strong>Upstream ↗</strong></a> &nbsp; ✦ &nbsp; <a href="CONTRIBUTING.md"><strong>Contributing</strong></a> &nbsp; ✦ &nbsp; <a href="LICENSE"><strong>License</strong></a></p>
+
+**Next Cloudinary** · The image component wraps Next.js image rendering with Cloudinary transformations and processing support.
+
+| Explore | What to look for |
+| :--- | :--- |
+| [`CldImage.tsx`](next-cloudinary/src/components/CldImage/CldImage.tsx) | Trace the image component and its callbacks. |
+| [`pnpm-workspace.yaml`](pnpm-workspace.yaml) | Review package boundaries. |
+| [`package.json`](docs/package.json) | Check documentation scripts. |
+
+---
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/62209650/196528621-b68e9e10-7e55-4c7d-9177-904cadbb4296.png" align="center" height=50>
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/62209650/196528761-a815025a-271a-4d8e-ac7e-cea833728bf9.png" align="center" height=50>
